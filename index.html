@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CineCutXZ</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+background:#0d0d0d;
+color:white;
+overflow-x:hidden;
+}
+
+header{
+padding:20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+color:#00e5ff;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+margin-left:20px;
+transition:.3s;
+}
+
+nav a:hover{
+color:#00e5ff;
+}
+
+.hero{
+height:90vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+background:linear-gradient(135deg,#111,#1f1f1f,#222);
+}
+
+.hero h1{
+font-size:50px;
+margin-bottom:15px;
+}
+
+.hero p{
+max-width:600px;
+color:#bfbfbf;
+line-height:1.6;
+}
+
+.btn{
+margin-top:30px;
+padding:15px 35px;
+background:#00e5ff;
+color:black;
+border:none;
+border-radius:50px;
+font-size:18px;
+font-weight:bold;
+cursor:pointer;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+box-shadow:0 0 20px #00e5ff;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+padding:50px 20px;
+}
+
+.card{
+background:#1a1a1a;
+padding:25px;
+border-radius:20px;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 20px rgba(0,229,255,.5);
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#111;
+color:#888;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:34px;
+}
+
+nav{
+display:none;
+}
+
+}
+</style>
+
+</head>
+<body>
+
+<header>
+
+<div class="logo"TN58MADX</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#video">Videos</a>
+<a href="#">Gallery</a>
+<a href="tel:9345234598">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h1>Create Amazing Content</h1>
+
+<p>
+Professional video editing, cinematic reels,
+creative designs and premium content.
+</p>
+
+<a href="https://www.instagram.com/_harikrixnaaa._/" class="btn" target="_blank">
+    INSTAGRAM PROFILE
+</a>
+
+</section>
+
+<section class="cards">
+
+<div class="card">
+<h2>Video Editing</h2>
+<p>Professional cinematic edits.</p>
+</div>
+
+<div class="card">
+<h2>Instagram Reels</h2>
+<p>High quality content creation.</p>
+</div>
+
+<div class="card">
+<h2>Premium Design</h2>
+<p>TN 58 MADX.</p>
+</div>
+
+</section>
+<section id="video" style="padding:50px 20px; text-align:center;">
+    <h2>My Video</h2>
+
+    <video width="100%" controls style="max-width:700px; border-radius:15px;">
+        <source src="C:\Users\chand_68v7a\OneDrive\Desktop\website\video.mp4" type="video/mp4">
+    </video>
+</section>
+
+<footer>
+© 2026 tn58editz
+</footer>
+
+</body>
+</html>
